@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بُستان الورد | تواصل معنا</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="brand">🌿 بُستان الورد</a>
+            <nav class="main-nav">
+                <a href="index.html">الرئيسية</a>
+                <a href="about.html">عن المتجر</a>
+                <a href="contact.html" class="active">تواصل معنا</a>
+            </nav>
+            <div class="basket-status">المختارات: <span id="itemCount">0</span></div>
+        </div>
+    </header>
+
+    <main class="page-wrapper">
+        <div class="section-heading">
+            <h2>تواصل معنا</h2>
+            <p>أرسل استفسارك أو طلب تنسيق خاص وسنرد عليك في أقرب وقت</p>
+        </div>
+
+        <form id="inquiryForm" class="inquiry-box">
+            <div class="field-group">
+                <label for="fullName">الاسم الكامل</label>
+                <input type="text" id="fullName" placeholder="اكتب اسمك الكامل" required>
+            </div>
+
+            <div class="field-group">
+                <label for="userEmail">البريد الإلكتروني</label>
+                <input type="email" id="userEmail" placeholder="name@example.com" required>
+            </div>
+
+            <div class="field-group">
+                <label for="userNote">تفاصيل الرسالة</label>
+                <textarea id="userNote" rows="4" placeholder="اكتب استفسارك أو نوع الباقة المطلوبة..." required></textarea>
+            </div>
+
+            <button type="submit" class="primary-btn full-btn">إرسال الطلب</button>
+            <p id="statusText" class="status-text"></p>
+        </form>
+    </main>
+
+    <footer class="site-footer">
+        <p>بُستان الورد لتنسيق الزهور والنباتات الداخلية</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
