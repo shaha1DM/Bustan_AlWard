@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أورا للديكور | الرئيسية</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">🕯️ أورا للديكور</div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">الرئيسية</a></li>
+                <li><a href="about.html">من نحن</a></li>
+                <li><a href="contact.html">تواصل معنا</a></li>
+            </ul>
+            <button type="button" class="cart-btn" id="cartToggleBtn" onclick="toggleCart()" aria-label="سلة المشتريات">
+                🛒 السلة <span class="cart-badge" id="cartCount">0</span>
+            </button>
+        </nav>
+    </header>
+
+    <aside class="cart-drawer" id="cartDrawer" aria-label="سلة الطلبات">
+        <div class="cart-header">
+            <h3>سلة الطلبات</h3>
+            <button type="button" class="close-cart" onclick="toggleCart()" aria-label="إغلاق السلة">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">السلة فارغة حالياً.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>الإجمالي:</span>
+                <strong id="cartTotal">0 ر.س</strong>
+            </div>
+            <button type="button" class="btn cart-checkout-btn" onclick="checkoutCart()">تأكيد الطلب</button>
+        </div>
+    </aside>
+    <div class="cart-backdrop" id="cartBackdrop" onclick="toggleCart()"></div>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>لمسات منزلية راقية.. تمنح مساحتك دفئاً</h1>
+            <p>نختار قطع ديكور وإكسسوارات منزلية بتصاميم هادئة وأنيقة لتكمل جمال كل زاوية في بيتك.</p>
+            <a href="#menu" class="btn">استكشف القطع</a>
+        </div>
+    </section>
+
+    <section id="menu" class="container">
+        <h2 class="section-title">أبرز قطع الديكور</h2>
+        <div class="cards-grid">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=500" alt="مصباح طاولة سيراميك">
+                <h3>مصباح طاولة سيراميك</h3>
+                <p>إضاءة دافئة ناعمة مع قاعدة سيراميك بلون رملي هادئ لغرف المعيشة والنوم.</p>
+                <span class="price">185 ر.س</span>
+                <button class="order-btn" onclick="orderItem('مصباح طاولة سيراميك', 185)">اطلب الآن</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=500" alt="مزهرية زجاجية معاصرة">
+                <h3>مزهرية زجاجية معاصرة</h3>
+                <p>تصميم انسيابي يبرز تنسيق الزهور المجففة والطبيعية على الطاولات الجانبية.</p>
+                <span class="price">95 ر.س</span>
+                <button class="order-btn" onclick="orderItem('مزهرية زجاجية معاصرة', 95)">اطلب الآن</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?w=500" alt="شموع معطرة فاخرة">
+                <h3>شموع معطرة فاخرة</h3>
+                <p>مزيج هادئ من الفانيليا وخشب الصندل في وعاء زجاجي أنيق.</p>
+                <span class="price">75 ر.س</span>
+                <button class="order-btn" onclick="orderItem('شموع معطرة فاخرة', 75)">اطلب الآن</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1540518614846-7eded433c457?w=500" alt="وسائد كتان مطرزة">
+                <h3>وسائد كتان مطرزة</h3>
+                <p>قماش كتان مريح بملمس طبيعي يضفي لمسة عصرية دافئة على الأرائك.</p>
+                <span class="price">110 ر.س</span>
+                <button class="order-btn" onclick="orderItem('وسائد كتان مطرزة', 110)">اطلب الآن</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=500" alt="لوحة جدارية تجريدية">
+                <h3>لوحة جدارية تجريدية</h3>
+                <p>تكوين فني بألوان محايدة متناغمة يناسب المداخل والصالات الحديثة.</p>
+                <span class="price">240 ر.س</span>
+                <button class="order-btn" onclick="orderItem('لوحة جدارية تجريدية', 240)">اطلب الآن</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1615529182904-14819c35db37?w=500" alt="مرآة بإطار خشبي">
+                <h3>مرآة بإطار خشبي</h3>
+                <p>إطار خشبي طبيعي يمنح المساحة اتساعاً وإشراقاً بصرياً مريحاً.</p>
+                <span class="price">290 ر.س</span>
+                <button class="order-btn" onclick="orderItem('مرآة بإطار خشبي', 290)">اطلب الآن</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=500" alt="سجادة صوف منسوجة">
+                <h3>سجادة صوف منسوجة</h3>
+                <p>نسج متقن يجمع بين الدفء والعملية لتحديد جلسات الضيافة بهدوء.</p>
+                <span class="price">360 ر.س</span>
+                <button class="order-btn" onclick="orderItem('سجادة صوف منسوجة', 360)">اطلب الآن</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1538688525198-9b88f6f53126?w=500" alt="صينية تقديم خشبية">
+                <h3>صينية تقديم خشبية</h3>
+                <p>مثالية لتقديم الضيافة أو ترتيب العطور والشموع على طاولة القهوة.</p>
+                <span class="price">88 ر.س</span>
+                <button class="order-btn" onclick="orderItem('صينية تقديم خشبية', 88)">اطلب الآن</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=500" alt="نبتة داخلية مع حوض">
+                <h3>نبتة داخلية مع حوض</h3>
+                <p>خضرة طبيعية تضفي حيوية وتوازناً بصرياً على زوايا العمل والمنزل.</p>
+                <span class="price">125 ر.س</span>
+                <button class="order-btn" onclick="orderItem('نبتة داخلية مع حوض', 125)">اطلب الآن</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>أورا للديكور المنزلي</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
